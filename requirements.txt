@@ -232,6 +232,8 @@ mdurl==0.1.2
     # via markdown-it-py
 mistune==3.2.1
     # via nbconvert
+msgspec==0.23.0
+    # via overturemaps
 nbclient==0.10.4
     # via nbconvert
 nbconvert==7.17.1
@@ -264,17 +266,15 @@ numpy==2.4.4
     #   pyogrio
     #   shapely
     #   workshop
-orjson==3.11.9
-    # via overturemaps
 overture-schema==2.0.0
     # via my-schema
-overture-schema-cli @ git+https://github.com/OvertureMaps/schema.git@e6b120a36a3c23f3de0a6122821ee5749eed9f91#subdirectory=packages/overture-schema-cli
+overture-schema-cli @ git+https://github.com/OvertureMaps/schema.git@1422ae58fbc67009e6c220afdf1eeb393f41512d#subdirectory=packages/overture-schema-cli
     # via
     #   overture-schema
     #   overture-schema-codegen
-overture-schema-codegen @ git+https://github.com/OvertureMaps/schema.git@e6b120a36a3c23f3de0a6122821ee5749eed9f91#subdirectory=packages/overture-schema-codegen
+overture-schema-codegen @ git+https://github.com/OvertureMaps/schema.git@1422ae58fbc67009e6c220afdf1eeb393f41512d#subdirectory=packages/overture-schema-codegen
     # via my-schema
-overture-schema-common @ git+https://github.com/OvertureMaps/schema.git@e6b120a36a3c23f3de0a6122821ee5749eed9f91#subdirectory=packages/overture-schema-common
+overture-schema-common @ git+https://github.com/OvertureMaps/schema.git@1422ae58fbc67009e6c220afdf1eeb393f41512d#subdirectory=packages/overture-schema-common
     # via
     #   overture-schema-cli
     #   overture-schema-codegen
@@ -285,7 +285,7 @@ overture-schema-common @ git+https://github.com/OvertureMaps/schema.git@e6b120a3
     #   overture-schema-theme-places
     #   overture-schema-theme-transportation
     #   overture-schema-validation
-overture-schema-system @ git+https://github.com/OvertureMaps/schema.git@e6b120a36a3c23f3de0a6122821ee5749eed9f91#subdirectory=packages/overture-schema-system
+overture-schema-system @ git+https://github.com/OvertureMaps/schema.git@1422ae58fbc67009e6c220afdf1eeb393f41512d#subdirectory=packages/overture-schema-system
     # via
     #   overture-schema-cli
     #   overture-schema-codegen
@@ -311,7 +311,7 @@ overture-schema-theme-transportation==2.0.0
     # via overture-schema
 overture-schema-validation==2.0.0
     # via overture-schema
-overturemaps==1.0.0
+overturemaps==2.1.2
     # via workshop
 packaging==26.2
     # via
